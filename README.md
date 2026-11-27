@@ -5,7 +5,7 @@ BiblioDrop is a comprehensive digital platform that connects avid readers and st
 
 ## 🔗 Live URLs
 - **Live Site:** [https://bibliodrop.vercel.app](https://bibliodrop.vercel.app)
-- **Server Site:** *[Your Server URL Here]* (Please replace this with your deployed backend API URL)
+- **Server Site:** *https://github.com/mohiuddinshanto/BiblioDrop_Server
 
 ## ✨ Key Features
 - **Role-based Dashboard & Access Control:** Dedicated dynamic dashboards for Admin, Librarian, and User.
